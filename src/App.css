@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+}
+.app { width: 100%; max-width: 520px; padding: 50px 20px; text-align: center; }
+header h1 { font-size: 40px; margin: 0; font-weight: 800; letter-spacing: -1px; }
+header h1 span { color: #4fc3f7; }
+header p { color: #cbd5e1; margin-top: 8px; font-size: 15px; }
+
+.card {
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  padding: 26px;
+  border-radius: 22px;
+  margin-top: 30px;
+  text-align: left;
+}
+.card label { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: #cbd5e1; }
+.card input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: white;
+}
+.buttons { display: flex; gap: 10px; margin-top: 18px; }
+.btn-primary {
+  flex: 1; background: #0288d1; color: white; border: none;
+  padding: 14px; border-radius: 12px; font-weight: 700; cursor: pointer; font-size: 15px;
+}
+.btn-primary:hover { background: #039be5; }
+.btn-secondary {
+  background: transparent; color: white; border: 1px solid rgba(255,255,255,0.4);
+  padding: 14px 18px; border-radius: 12px; cursor: pointer;
+}
+
+.result-card {
+  background: white; color: #1e293b; border-radius: 24px;
+  padding: 28px; margin-top: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+.result-title { margin: 0; color: #64748b; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+.age-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 18px 0; }
+.age-grid div { background: #f1f5f9; padding: 16px 0; border-radius: 16px; }
+.age-grid strong { display: block; font-size: 32px; color: #0288d1; }
+.age-grid span { font-size: 13px; color: #64748b; }
+.infos { border-top: 1px solid #e2e8f0; padding-top: 16px; display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.infos div { display: flex; justify-content: space-between; font-size: 14px; }
+
+.error { background: #fee2e2; color: #b91c1c; padding: 10px; border-radius: 10px; font-size: 14px; }
+.hint { color: #94a3b8; margin-top: 20px; }
+footer { margin-top: 35px; font-size: 12px; color: #94a3b8; }
